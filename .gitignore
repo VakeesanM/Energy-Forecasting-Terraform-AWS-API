@@ -1,1 +1,9 @@
-src\model\data\eia930_sce_hourly_demand.csv
+src/storage/.terraform.lock.hcl
+src/storage/terraform.tfstate
+src/model/data/eia930_sce_hourly_demand.csv
+src/storage/terraform.tfstate.backup
+src/storage/.terraform/providers/registry.terraform.io/hashicorp/archive/2.8.1/windows_amd64/LICENSE.txt
+src/storage/.terraform/providers/registry.terraform.io/hashicorp/archive/2.8.1/windows_amd64/terraform-provider-archive_v2.8.1_x5.exe
+.gitignore
+src/storage/.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/windows_amd64/LICENSE.txt
+src/storage/.terraform/providers/registry.terraform.io/hashicorp/aws/5.100.0/windows_amd64/terraform-provider-aws_v5.100.0_x5.exe
