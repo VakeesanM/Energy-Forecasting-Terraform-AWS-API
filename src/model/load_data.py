@@ -81,14 +81,14 @@ def process(path):
     
 
 def main():
-
+    """
     rows = fetch_data()
     if not rows:
         sys.exit("The API returned no data.")
  
     save_csv(rows, OUTPUT_FILE)
     process(OUTPUT_FILE)
-    
+    """
     session = boto3.Session(profile_name="energy")
     s3 = session.client('s3')
     s3.upload_file(
@@ -97,8 +97,8 @@ def main():
         Key='data/hourly_data.csv'
     )
 
-    print(f"Saved {len(rows)} rows to {OUTPUT_FILE}")
-    print(f"Range: {rows[-1]['period']} to {rows[0]['period']} (UTC)")
+    #print(f"Saved {len(rows)} rows to {OUTPUT_FILE}")
+    #print(f"Range: {rows[-1]['period']} to {rows[0]['period']} (UTC)")
 
 if __name__ == "__main__":
     main()

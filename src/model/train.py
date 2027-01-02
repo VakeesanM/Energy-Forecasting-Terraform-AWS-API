@@ -35,7 +35,7 @@ def train(data):
 
 if __name__ == '__main__':
 
-    data = pd.read_csv(os.path.join(os.environ["SM_CHANNEL_TRAIN"], "train.csv"))
+    data = pd.read_csv(os.path.join(os.environ["SM_CHANNEL_TRAIN"], "eia930_sce_hourly_demand.csv"))
     model = train(data)
     joblib.dump(model, os.path.join(os.environ["SM_MODEL_DIR"], "model.joblib"))
 

@@ -1,6 +1,7 @@
 import json, os, joblib
 import numpy as np, pandas as pd
 
+
 def model_fn(model_dir):
     return joblib.load(os.path.join(model_dir, "model.joblib"))
 
